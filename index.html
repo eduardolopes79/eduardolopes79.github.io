@@ -74,7 +74,7 @@ h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.5rem
 .response { background: var(--code-bg); color: var(--code-fg); border-radius: 12px; border: 1px solid var(--line); overflow: hidden; font-family: var(--font-mono); font-size: 13px; line-height: 1.7; }
 .response-bar { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 11px 16px; border-bottom: 1px solid rgba(255,255,255,0.08); color: var(--code-dim); font-size: 12.5px; }
 .response-bar b { color: var(--code-key); font-weight: 500; }
-.response pre { margin: 0; padding: 16px; overflow-x: auto; }
+.response pre { margin: 0; padding: 16px; white-space: pre-wrap; overflow-wrap: anywhere; }
 .k { color: var(--code-key); }
 .s { color: var(--code-str); }
 .d { color: var(--code-dim); }
@@ -99,7 +99,7 @@ h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem
 .group.learning { border-style: dashed; }
 .group.learning .chips li { background: transparent; border: 1px dashed var(--accent); }
 
-.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; }
 .project { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .project-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .status { font-family: var(--font-mono); font-size: 12.5px; color: var(--accent); }
@@ -156,8 +156,8 @@ footer { border-top: 1px solid var(--line); padding-top: 22px; display: flex; ju
   <span class="k">"formacao"</span>: <span class="s">"Análise e Desenvolvimento de Sistemas"</span>,
   <span class="k">"instituicao"</span>: <span class="s">"UNINASSAU"</span>,
   <span class="k">"stack"</span>: <span class="d">[</span><span class="s">"Python"</span>, <span class="s">"FastAPI"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"SQLAlchemy"</span><span class="d">]</span>,
-  <span class="k">"ferramentas"</span>: <span class="d">[</span><span class="s">"Git"</span>, <span class="s">"GitHub"</span><span class="d">]</span>, <span class="d">[</span><span class="s">"Docker"</span>
-  <span class="k">"aprendendo"</span>: <span class="d">[</span><span class="s">"Aprofundando FastAPI"</span>
+  <span class="k">"ferramentas"</span>: <span class="d">[</span><span class="s">"Git"</span>, <span class="s">"GitHub"</span>, <span class="s">"Docker"</span><span class="d">]</span>,
+  <span class="k">"aprendendo"</span>: <span class="d">[</span><span class="s">"Aprofundando em FastAPI"</span><span class="d">]</span>,
   <span class="k">"objetivo"</span>: <span class="s">"Atuar como programador Backend"</span>
 <span class="d">}</span></pre>
       </div>
@@ -189,7 +189,7 @@ footer { border-top: 1px solid var(--line); padding-top: 22px; display: flex; ju
         </div>
         <div class="group">
           <h3>banco de dados</h3>
-          <ul class="chips"><li>PostgreSQL</li><li>SQLAlchemy</li></ul>
+          <ul class="chips"><li>SQL</li><li>PostgreSQL</li><li>SQLAlchemy</li></ul>
         </div>
         <div class="group">
           <h3>front-end básico</h3>
@@ -199,9 +199,13 @@ footer { border-top: 1px solid var(--line); padding-top: 22px; display: flex; ju
           <h3>versionamento</h3>
           <ul class="chips"><li>Git</li><li>GitHub</li></ul>
         </div>
+        <div class="group">
+          <h3>infraestrutura e deploy</h3>
+          <ul class="chips"><li>Docker</li></ul>
+        </div>
         <div class="group learning">
           <h3>aprendendo agora</h3>
-          <ul class="chips"><li>Docker</li><li>Fly.io</li></ul>
+          <ul class="chips"><li>Aprofundando em FastAPI</li></ul>
         </div>
       </div>
     </section>
@@ -216,10 +220,10 @@ footer { border-top: 1px solid var(--line); padding-top: 22px; display: flex; ju
           </div>
           <h3>API com FastAPI</h3>
           <p>Projeto para construir uma API com Python e FastAPI, usando SQLAlchemy para guardar e consultar os dados. O código completo e o histórico de commits estão no GitHub.</p>
-          <ul class="chips"><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>Docker</li><li>Fly.io</li></ul>
+          <ul class="chips"><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>Docker</li></ul>
           <a class="link" href="https://github.com/eduardolopes79/fastapi" target="_blank" rel="noopener">Ver código no GitHub</a>
         </article>
-         <article class="projects">
+        <article class="project">
           <div class="project-head">
             <span class="status">Em desenvolvimento</span>
           </div>
